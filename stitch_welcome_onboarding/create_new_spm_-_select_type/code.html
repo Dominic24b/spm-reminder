@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Select SPM Type</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1173d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+            },
+            fontFamily: {
+              "display": ["Public Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      body {
+        font-family: 'Public Sans', sans-serif;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<div class="flex items-center p-4 pb-2 justify-between sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-gray-800 dark:text-gray-200">arrow_back</span>
+</div>
+<h1 class="text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center text-gray-900 dark:text-white">Create New SPM</h1>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-transparent text-gray-800 dark:text-gray-200 gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-gray-800 dark:text-gray-200 text-2xl">help_outline</span>
+</button>
+</div>
+</div>
+<div class="px-4 pt-2 pb-4">
+<p class="text-gray-600 dark:text-gray-400 text-base font-normal leading-normal">Choose the category that best fits your payment request.</p>
+</div>
+<div class="flex flex-col gap-3 px-4 pb-6">
+<div class="flex items-center gap-4 bg-white/5 dark:bg-gray-800/50 p-4 min-h-[72px] rounded-xl border border-gray-200/50 dark:border-gray-700/50 hover:border-primary/50 dark:hover:border-primary/70 cursor-pointer transition-all duration-200">
+<div class="flex items-center gap-4 flex-1">
+<div class="text-amber-500 dark:text-amber-400 flex items-center justify-center rounded-lg bg-amber-500/10 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">flight_takeoff</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Perjalanan Dinas</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">For all expenses related to official travel.</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="text-gray-400 dark:text-gray-500 flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white/5 dark:bg-gray-800/50 p-4 min-h-[72px] rounded-xl border border-gray-200/50 dark:border-gray-700/50 hover:border-primary/50 dark:hover:border-primary/70 cursor-pointer transition-all duration-200">
+<div class="flex items-center gap-4 flex-1">
+<div class="text-amber-500 dark:text-amber-400 flex items-center justify-center rounded-lg bg-amber-500/10 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">shopping_cart</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Belanja Barang</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">For purchasing office supplies, equipment, etc.</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="text-gray-400 dark:text-gray-500 flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white/5 dark:bg-gray-800/50 p-4 min-h-[72px] rounded-xl border border-gray-200/50 dark:border-gray-700/50 hover:border-primary/50 dark:hover:border-primary/70 cursor-pointer transition-all duration-200">
+<div class="flex items-center gap-4 flex-1">
+<div class="text-amber-500 dark:text-amber-400 flex items-center justify-center rounded-lg bg-amber-500/10 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">engineering</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Proyek</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">For expenses related to a specific project.</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="text-gray-400 dark:text-gray-500 flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white/5 dark:bg-gray-800/50 p-4 min-h-[72px] rounded-xl border border-gray-200/50 dark:border-gray-700/50 hover:border-primary/50 dark:hover:border-primary/70 cursor-pointer transition-all duration-200">
+<div class="flex items-center gap-4 flex-1">
+<div class="text-amber-500 dark:text-amber-400 flex items-center justify-center rounded-lg bg-amber-500/10 shrink-0 size-12">
+<span class="material-symbols-outlined text-2xl">groups</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-gray-900 dark:text-white text-base font-medium leading-normal line-clamp-1">Honorarium/Gaji</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal line-clamp-2">For non-employee compensation or external staff.</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="text-gray-400 dark:text-gray-500 flex size-7 items-center justify-center">
+<span class="material-symbols-outlined">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>
